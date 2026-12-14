@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" viewBox="0 0 760 330" role="img" aria-labelledby="title desc">
+  <title id="title">Transportation tableau</title>
+  <desc id="desc">A cost and shipment table with supplier capacities and customer demands.</desc>
+  <rect width="760" height="330" fill="#fff"/>
+  <g font-family="sans-serif" fill="#172554">
+    <text x="380" y="32" text-anchor="middle" font-size="21" font-weight="bold">Customers</text>
+    <text x="94" y="190" text-anchor="middle" font-size="19" font-weight="bold">Suppliers</text>
+    <text x="686" y="185" text-anchor="middle" font-size="18" font-weight="bold">Supply</text>
+    <text x="389" y="309" text-anchor="middle" font-size="18" font-weight="bold">Demand</text>
+    <text x="270" y="60" text-anchor="middle" font-size="16">C1</text><text x="390" y="60" text-anchor="middle" font-size="16">C2</text><text x="510" y="60" text-anchor="middle" font-size="16">C3</text>
+    <text x="134" y="112" text-anchor="middle" font-size="16">S1</text><text x="134" y="182" text-anchor="middle" font-size="16">S2</text><text x="134" y="252" text-anchor="middle" font-size="16">S3</text>
+  </g>
+  <g fill="none" stroke="#64748b" stroke-width="1.5">
+    <path d="M190 75 H570 M190 145 H570 M190 215 H570 M190 285 H570"/>
+    <path d="M190 75 V285 M310 75 V285 M430 75 V285 M550 75 V285"/>
+  </g>
+  <g font-family="sans-serif" text-anchor="middle" fill="#0f172a">
+    <g font-size="13" fill="#475569">
+      <text x="250" y="100">cost c11</text><text x="370" y="100">cost c12</text><text x="490" y="100">cost c13</text>
+      <text x="250" y="170">cost c21</text><text x="370" y="170">cost c22</text><text x="490" y="170">cost c23</text>
+      <text x="250" y="240">cost c31</text><text x="370" y="240">cost c32</text><text x="490" y="240">cost c33</text>
+    </g>
+    <g font-size="17">
+      <text x="250" y="127">x11</text><text x="370" y="127">x12</text><text x="490" y="127">x13</text>
+      <text x="250" y="197">x21</text><text x="370" y="197">x22</text><text x="490" y="197">x23</text>
+      <text x="250" y="267">x31</text><text x="370" y="267">x32</text><text x="490" y="267">x33</text>
+      <text x="650" y="120">s1</text><text x="650" y="190">s2</text><text x="650" y="260">s3</text>
+      <text x="250" y="305">d1</text><text x="370" y="305">d2</text><text x="490" y="305">d3</text>
+    </g>
+  </g>
+</svg>

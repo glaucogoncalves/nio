@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" viewBox="0 0 760 330" role="img" aria-labelledby="title desc">
+  <title id="title">Assignment network</title>
+  <desc id="desc">A bipartite network connecting three workers to three jobs, with assignment costs on the links.</desc>
+  <rect width="760" height="330" fill="#fff"/>
+  <text x="150" y="34" text-anchor="middle" font-family="sans-serif" font-size="20" font-weight="bold" fill="#172554">Workers</text>
+  <text x="610" y="34" text-anchor="middle" font-family="sans-serif" font-size="20" font-weight="bold" fill="#172554">Jobs</text>
+  <g stroke="#94a3b8" stroke-width="1.5">
+    <path d="M190 85 L570 85"/><path d="M190 85 L570 165"/><path d="M190 85 L570 245"/>
+    <path d="M190 165 L570 85"/><path d="M190 165 L570 165"/><path d="M190 165 L570 245"/>
+    <path d="M190 245 L570 85"/><path d="M190 245 L570 165"/><path d="M190 245 L570 245"/>
+  </g>
+  <g font-family="sans-serif" font-size="13" text-anchor="middle" fill="#475569">
+    <text x="380" y="72">c11</text><text x="410" y="119">c12</text><text x="330" y="166">c13</text>
+    <text x="330" y="113">c21</text><text x="380" y="158">c22</text><text x="410" y="202">c23</text>
+    <text x="430" y="160">c31</text><text x="330" y="208">c32</text><text x="380" y="267">c33</text>
+  </g>
+  <g font-family="sans-serif" font-size="16" text-anchor="middle">
+    <g fill="#dbeafe" stroke="#2563eb" stroke-width="2"><circle cx="150" cy="85" r="28"/><circle cx="150" cy="165" r="28"/><circle cx="150" cy="245" r="28"/></g>
+    <g fill="#dcfce7" stroke="#16a34a" stroke-width="2"><circle cx="610" cy="85" r="28"/><circle cx="610" cy="165" r="28"/><circle cx="610" cy="245" r="28"/></g>
+    <g fill="#0f172a"><text x="150" y="91">W1</text><text x="150" y="171">W2</text><text x="150" y="251">W3</text><text x="610" y="91">J1</text><text x="610" y="171">J2</text><text x="610" y="251">J3</text></g>
+  </g>
+</svg>

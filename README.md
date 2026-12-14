@@ -76,7 +76,7 @@ Each student's assessment will be based on a holistic assessment across several 
 
 ## Links
 
-* About BrownianMotion: https://scipy-cookbook.readthedocs.io/items/BrownianMotion.html
-* Mathematical Programming in Python: https://www.pyomo.org/
-* Nature-Inspired Methods https://github.com/Valdecy/pyMetaheuristic 
-* MOO Methods https://github.com/anyoptimization/pymoo
+* About BrownianMotion: <https://scipy-cookbook.readthedocs.io/items/BrownianMotion.html>
+* Mathematical Programming in Python: <https://www.pyomo.org/>
+* Nature-Inspired Methods <https://github.com/Valdecy/pyMetaheuristic>
+* MOO Methods <https://github.com/anyoptimization/pymoo>
